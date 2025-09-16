@@ -1,0 +1,10 @@
+{
+  "name": "api",
+  "entryPoint": "handler",
+  "runtime": "nodejs20",
+  "region": "us-central1",
+  "trigger": {
+    "httpTrigger": {}
+  },
+  "allowUnauthenticated": true
+}

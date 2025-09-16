@@ -1,0 +1,29 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build TypeScript project",
+			"type": "shell",
+			"command": "npm run build",
+			"args": [],
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Start Node.js server",
+			"type": "shell",
+			"command": "npm start",
+			"args": [],
+			"group": "none"
+		},
+		{
+			"label": "Start Node.js server",
+			"type": "shell",
+			"command": "npm start",
+			"args": [],
+			"group": "none"
+		}
+	]
+}
